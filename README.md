@@ -1,6 +1,6 @@
 # Student-Marksheet
 name = input("Enter Student Name : ")
-roll = int(input("Enter Roll Number : ")
+roll = input("Enter Roll Number : ")
 course = input("Enter Course Name : ")
 print("\nEnter marks out of 100 : \n")
 s1= int(input("Subject 1: "))
